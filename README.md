@@ -1,58 +1,54 @@
-# Hi, I'm Aditya Pramanik 👋
+# Aditya Pramanik
 
-🎓 Computer Science undergraduate at **Meghnad Saha Institute of Technology (MSIT)**  
-🤖 Exploring **AI/ML and AI Engineering**, with a focus on learning by building.
+**Computer Science undergraduate | Aspiring AI/ML Engineer | Programmer & Builder**
 
-I'm interested in understanding how intelligent systems work — from machine learning fundamentals to neural networks, LLM applications and AI agents.
+I love programming and I'm fascinated by the idea of building autonomous systems — software that can reason, make decisions and take action with minimal human intervention.
 
-## 🔭 What I'm Working On
+I'm pursuing my B.Tech in Computer Science at **Meghnad Saha Institute of Technology (MSIT)**. My interest in AI/ML has been growing for a long time, and I'm now putting more of my time into getting closer to the field: strengthening my fundamentals, building practical projects and learning from the wider developer community.
 
-- **Deep Learning:** Building my [PyTorch Learning Journey](https://github.com/devadi2912/pytorch-learning-journey), documenting concepts through hands-on notebooks and classification projects.
-- **Python & Backend Development:** Developing a Library Management System.
-- **AI Applications:** Exploring local LLMs, RAG pipelines and practical AI-powered applications.
+I'm currently serving as the **AI/ML Domain Lead at Google Developer Groups on Campus (GDGC), MSIT, for 2026–27**. This role means a lot to me. It brings me closer to the technology and industry I have been working towards, while giving me the opportunity to learn with others, contribute to a developer community and help create more exposure to AI/ML on campus.
 
-## 🧰 Tools & Technologies
+## What I'm Working On
+
+- **Machine Learning & Deep Learning:** Strengthening my ML foundations and learning to build neural networks, currently working through PyTorch.
+- **LLMs & RAG:** Slowly exploring large language models, retrieval-augmented generation and local LLM applications.
+- **AI Engineering:** Experimenting with practical AI applications and exploring how autonomous systems and AI agents can be built.
+- **Python Development:** Working on a Library Management System as I continue improving my programming and software development skills.
+
+## Skills & Technologies
+
+**Programming:** Python, C, C++, Java, SQL  
+**AI/ML:** Machine Learning fundamentals, data preprocessing, classification, model evaluation, PyTorch, neural network fundamentals  
+**Libraries & Tools:** NumPy, Pandas, Scikit-learn, MySQL, Git, GitHub, VS Code, Google Colab, Linux, Ollama, Streamlit, FAISS
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
 
-## 💡 Skills
+## Goals
 
-**Languages:** Python, C, C++, SQL  
-**Machine Learning:** Data preprocessing, feature scaling, classification, model evaluation  
-**Deep Learning:** PyTorch, tensors, autograd, neural networks, training loops, Dataset & DataLoader  
-**Tools:** NumPy, Pandas, Scikit-learn, MySQL, Git, GitHub, VS Code, Linux, Ollama, Streamlit, FAISS
+I'm working towards becoming an **AI/ML Engineer and eventually an AI Engineer**. My current focus is on building strong foundations in machine learning and deep learning before moving deeper into:
 
-## 🏆 Highlights
+- Neural networks, deep learning and NLP
+- LLM applications, RAG and AI agents
+- Local and efficient AI systems
+- Open-source collaboration and industry-oriented projects
 
-- AI/ML Domain Lead at **Google Developer Groups on Campus (GDGC), MSIT** — 2026–27.
-- Completed the first five learning modules in my PyTorch journey, covering tensors, autograd, preprocessing, neural networks and data loading.
-- Built hands-on classification experiments using the Titanic and Wisconsin Breast Cancer datasets.
+I'm also preparing for **GATE 2027 (Computer Science and Data Science & AI)**.
 
-## 🎯 Goals & What I Want to Build
-
-I'm currently strengthening my foundations in **AI/ML and Deep Learning** while progressing towards **AI Engineering**.
-
-My long-term interests include:
-- Building practical LLM applications and RAG systems.
-- Exploring AI agents and tools that work with local models.
-- Understanding and building systems around NLP, Transformers and smaller language models.
-- Contributing to meaningful open-source projects.
-
-I'm also preparing for **GATE 2027 (CS and DA)**.
-
-## 📫 Connect
+## Connect
 
 - **GitHub:** [@devadi2912](https://github.com/devadi2912)
 
 ---
 
-*Learning consistently. Building practically. Improving one project at a time.*
+*Learning step by step, building with purpose, and staying curious about what's next.*
