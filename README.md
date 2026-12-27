@@ -52,7 +52,7 @@ I'm also preparing for **GATE 2027 (Computer Science and Data Science & AI)**.
 
 ---
 
-*Learning step by step, building with purpose, and staying curious about what's next.*
+*"A calm mind can outperform a stressed genius!"*
 
 <p align="center">
   <img src="https://i.pinimg.com/1200x/b8/b8/cb/b8b8cbbc64501a447a955e4fcec92bfd.jpg" width="100%" alt="A peaceful robot enjoying a quiet moment in nature" />
