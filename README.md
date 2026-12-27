@@ -1,4 +1,4 @@
-# Aditya Pramanik
+# 👋 Hello there, I'm Aditya Pramanik!
 
 **Computer Science undergraduate | Aspiring AI/ML Engineer | Programmer & Builder**
 
@@ -6,7 +6,7 @@ I love programming and I'm fascinated by the idea of building autonomous systems
 
 I'm pursuing my B.Tech in Computer Science at **Meghnad Saha Institute of Technology (MSIT)**. My interest in AI/ML has been growing for a long time, and I'm now putting more of my time into getting closer to the field: strengthening my fundamentals, building practical projects and learning from the wider developer community.
 
-I'm currently serving as the **AI/ML Domain Lead at Google Developer Groups on Campus (GDGC), MSIT, for 2026–27**. This role means a lot to me. It brings me closer to the technology and industry I have been working towards, while giving me the opportunity to learn with others, contribute to a developer community and help create more exposure to AI/ML on campus.
+I'm currently serving as the **AI/ML Domain Lead at Google Developer Groups on Campus (GDGC), MSIT, for 2026–27**. This role means a lot to me ✨. It brings me closer to the technology and industry I have been working towards, while giving me the opportunity to learn with others, contribute to a developer community and help create more exposure to AI/ML on campus.
 
 ## What I'm Working On
 
@@ -48,6 +48,7 @@ I'm also preparing for **GATE 2027 (Computer Science and Data Science & AI)**.
 ## Connect
 
 - **GitHub:** [@devadi2912](https://github.com/devadi2912)
+- **LinkedIn:** [Aditya Pramanik](https://www.linkedin.com/in/aditya-pramanik-570041356)
 
 ---
 
